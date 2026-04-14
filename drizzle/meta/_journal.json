@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1772631993171,
+      "tag": "0000_yummy_preak",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1772632335369,
+      "tag": "0001_secret_sersi",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1772633869242,
+      "tag": "0002_lovely_marrow",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1776083706244,
+      "tag": "0003_wild_glorian",
+      "breakpoints": true
+    }
+  ]
+}

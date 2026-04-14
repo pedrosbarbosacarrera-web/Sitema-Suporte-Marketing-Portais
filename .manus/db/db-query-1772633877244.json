@@ -1,0 +1,9 @@
+{
+  "query": "ALTER TABLE `tickets` ADD `previsao` timestamp;\nALTER TABLE `tickets` ADD `priority` enum('Baixa','Média','Alta','Urgente') DEFAULT 'Média' NOT NULL;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2pn2my2fbjq4odF.92fafa1201ff --database gfv5Qh5b3L5qweQFG4UPZz --execute ALTER TABLE `tickets` ADD `previsao` timestamp;\nALTER TABLE `tickets` ADD `priority` enum('Baixa','Média','Alta','Urgente') DEFAULT 'Média' NOT NULL;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 914
+}

@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE `tickets` (\n\t`id` int AUTO_INCREMENT NOT NULL,\n\t`code` varchar(20) NOT NULL,\n\t`createdDate` timestamp NOT NULL DEFAULT (now()),\n\t`createdBy` varchar(255) NOT NULL,\n\t`problem` text NOT NULL,\n\t`treatment` text,\n\t`status` enum('Não visualizado','Em andamento','Concluído') NOT NULL DEFAULT 'Não visualizado',\n\t`userId` int NOT NULL,\n\t`createdAt` timestamp NOT NULL DEFAULT (now()),\n\t`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,\n\tCONSTRAINT `tickets_id` PRIMARY KEY(`id`),\n\tCONSTRAINT `tickets_code_unique` UNIQUE(`code`)\n);\nALTER TABLE `tickets` ADD CONSTRAINT `tickets_userId_users_id_fk` FOREIGN KEY (`userId`) REFERENCES `users`(`id`) ON DELETE cascade ON UPDATE no action;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2pn2my2fbjq4odF.92fafa1201ff --database gfv5Qh5b3L5qweQFG4UPZz --execute CREATE TABLE `tickets` (\n\t`id` int AUTO_INCREMENT NOT NULL,\n\t`code` varchar(20) NOT NULL,\n\t`createdDate` timestamp NOT NULL DEFAULT (now()),\n\t`createdBy` varchar(255) NOT NULL,\n\t`problem` text NOT NULL,\n\t`treatment` text,\n\t`status` enum('Não visualizado','Em andamento','Concluído') NOT NULL DEFAULT 'Não visualizado',\n\t`userId` int NOT NULL,\n\t`createdAt` timestamp NOT NULL DEFAULT (now()),\n\t`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,\n\tCONSTRAINT `tickets_id` PRIMARY KEY(`id`),\n\tCONSTRAINT `tickets_code_unique` UNIQUE(`code`)\n);\nALTER TABLE `tickets` ADD CONSTRAINT `tickets_userId_users_id_fk` FOREIGN KEY (`userId`) REFERENCES `users`(`id`) ON DELETE cascade ON UPDATE no action;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1413
+}
