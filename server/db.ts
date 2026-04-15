@@ -100,10 +100,10 @@ export async function getNextTicketCode(): Promise<string> {
 
   // Get the highest ticket number
   const result: any = await db.execute(
-    "SELECT MAX(CAST(SUBSTRING(code, 4) AS UNSIGNED)) as maxNum FROM tickets"
+    "SELECT COALESCE(MAX(CAST(SUBSTRING(code, 4) AS UNSIGNED)), 0) as maxNum FROM tickets"
   );
   
-  const maxNum = result?.[0]?.[0]?.maxNum || 0;
+  const maxNum = result?.[0]?.maxNum || 0;
   const nextNum = maxNum + 1;
   
   // Format as TK-001, TK-002, etc.
